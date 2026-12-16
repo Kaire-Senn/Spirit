@@ -1,0 +1,23 @@
+
+> @spirit/desktop@0.0.0 start /Users/Mystic/Spirit/worktrees/m2-desktop/spirit-desktop
+> vite build && electron .
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 1646 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           0.47 kB │ gzip:   0.32 kB
+dist/assets/spirit-logo-BaguIAhf.png     62.62 kB
+dist/assets/index-DHUgnY_K.css          385.92 kB │ gzip:  52.38 kB
+dist/assets/index-ZUc8rduZ.js         1,081.69 kB │ gzip: 349.38 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 277ms
+Downloading Electron binary...
+ ELIFECYCLE  Command failed.
+/Users/Mystic/Spirit/worktrees/m2-desktop/node_modules/.pnpm/electron@45.3.0/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron exited with signal SIGTERM

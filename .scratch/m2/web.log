@@ -1,0 +1,12 @@
+
+> @spirit/web@0.0.0 dev /Users/Mystic/Spirit/worktrees/m2-web/spirit-web
+> vite
+
+
+  VITE v8.4.2  ready in 169 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+/Users/Mystic/Spirit/worktrees/m2-web/spirit-web:
+ ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @spirit/web@0.0.0 dev: `vite`
+Command failed with signal "SIGTERM"

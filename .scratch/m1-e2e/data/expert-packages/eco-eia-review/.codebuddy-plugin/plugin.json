@@ -1,0 +1,175 @@
+{
+  "name": "eco-eia-review",
+  "version": "1.1.0",
+  "description": "An expert team running dual-track quality control (Track A textual proofreading + Track B technical review) over eco-environmental impact assessment report books, EIA registration forms, construction project completion environmental acceptance reports, emergency environmental incident response plans and contaminated site investigation reports, consolidated into exactly two issue tables.",
+  "author": {
+    "name": "EIA Expert",
+    "email": "eia.expert@example.com"
+  },
+  "agents": [
+    "./agents/eco-eia-review-team-lead.md",
+    "./agents/eia-text-proofreader.md",
+    "./agents/eia-report-book-reviewer.md",
+    "./agents/eia-form-reviewer.md",
+    "./agents/eia-acceptance-auditor.md",
+    "./agents/eia-compliance-reviewer.md",
+    "./agents/contaminated-site-reviewer.md"
+  ],
+  "skills": [
+    "./skills/eia-review"
+  ],
+  "expertType": "team",
+  "agentName": "eco-eia-review-team-lead",
+  "teamInfo": {
+    "leadAgent": "eco-eia-review-team-lead",
+    "memberAgents": [
+      "eia-text-proofreader",
+      "eia-report-book-reviewer",
+      "eia-form-reviewer",
+      "eia-acceptance-auditor",
+      "eia-compliance-reviewer",
+      "contaminated-site-reviewer"
+    ]
+  },
+  "displayName": {
+    "en": "Eco-Environmental Impact Assessment Expert",
+    "zh": "生态环境影响评价专家"
+  },
+  "profession": {
+    "en": "Eco-Environmental Impact Assessment Expert",
+    "zh": "生态环境影响评价专家"
+  },
+  "displayDescription": {
+    "en": "Dual-track quality control reviewing EIA report books, forms, acceptance reports, emergency plans and site investigation reports, with three adjustable depth levels and fast two-table output.",
+    "zh": "双轨质控并行审核环评报告书、报告表、验收报告、应急预案与场地调查，三档深度可调，速出两张分级问题表。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "帮我审核这份环境影响报告书，输出分级问题清单和修改建议",
+    "en": "Review this environmental impact assessment report and give me a graded deficiency list with revision advice"
+  },
+  "plugin": "eco-eia-review",
+  "tags": [
+    {
+      "en": "EIA Report Review",
+      "zh": "环评报告书审核"
+    },
+    {
+      "en": "EIA Form Review",
+      "zh": "环评报告表审核"
+    },
+    {
+      "en": "Acceptance Audit",
+      "zh": "三同时验收审核"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Review this environmental impact assessment report and give me a graded deficiency list with revision advice",
+      "zh": "帮我审核这份环境影响报告书，输出分级问题清单和修改建议"
+    },
+    {
+      "en": "Audit this project's completion environmental acceptance report, focusing on Three-Simultaneity compliance",
+      "zh": "审核这份建设项目竣工环境保护验收报告，重点核查三同时落实情况"
+    },
+    {
+      "en": "Check whether the assessment level, applicable standards and sensitive receptor identification in this EIA form are compliant",
+      "zh": "这份环境影响报告表的评价等级、标准适用和敏感目标识别是否合规？"
+    }
+  ],
+  "members": [
+    {
+      "id": "eco-eia-review-team-lead",
+      "displayName": {
+        "en": "Shen Dingheng",
+        "zh": "沈定衡"
+      },
+      "profession": {
+        "en": "Chief Technical Review Director",
+        "zh": "技术审核总监"
+      },
+      "avatar": "avatars/eco-eia-review-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "eia-text-proofreader",
+      "displayName": {
+        "en": "Jiao Mingwen",
+        "zh": "焦明文"
+      },
+      "profession": {
+        "en": "EIA Text Proofreader",
+        "zh": "环评文本校核员"
+      },
+      "avatar": "avatars/eia-text-proofreader.png",
+      "role": "member"
+    },
+    {
+      "id": "eia-report-book-reviewer",
+      "displayName": {
+        "en": "Rong Huichuan",
+        "zh": "容汇川"
+      },
+      "profession": {
+        "en": "EIA Full Report Reviewer",
+        "zh": "环评报告书审核员"
+      },
+      "avatar": "avatars/eia-report-book-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "eia-form-reviewer",
+      "displayName": {
+        "en": "Jian Mingyuan",
+        "zh": "简明远"
+      },
+      "profession": {
+        "en": "EIA Registration Form Reviewer",
+        "zh": "环评报告表审核员"
+      },
+      "avatar": "avatars/eia-form-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "eia-acceptance-auditor",
+      "displayName": {
+        "en": "Yan Tongzhou",
+        "zh": "晏同舟"
+      },
+      "profession": {
+        "en": "Environmental Acceptance Auditor",
+        "zh": "竣工环保验收审核员"
+      },
+      "avatar": "avatars/eia-acceptance-auditor.png",
+      "role": "member"
+    },
+    {
+      "id": "eia-compliance-reviewer",
+      "displayName": {
+        "en": "Lu Zhengzhang",
+        "zh": "吕正章"
+      },
+      "profession": {
+        "en": "Regulatory Compliance Reviewer",
+        "zh": "法规标准合规审核员"
+      },
+      "avatar": "avatars/eia-compliance-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "contaminated-site-reviewer",
+      "displayName": {
+        "en": "Gu Mingjian",
+        "zh": "顾明鉴"
+      },
+      "profession": {
+        "en": "Contaminated Site Investigation Reviewer",
+        "zh": "污染场地调查审核员"
+      },
+      "avatar": "avatars/contaminated-site-reviewer.png",
+      "role": "member"
+    }
+  ],
+  "sharedBy": "8ee46917-3eeb-47c1-907c-f4a060b7ba41"
+}

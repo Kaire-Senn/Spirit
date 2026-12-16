@@ -1,0 +1,74 @@
+
+> @spirit/desktop@0.0.0 dist:mac /Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+> pnpm build && node scripts/prepare.mjs && electron-builder --mac
+
+
+> @spirit/desktop@0.0.0 build /Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+> vue-tsc --noEmit && vite build
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 1647 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           0.47 kB │ gzip:   0.32 kB
+dist/assets/spirit-logo-BaguIAhf.png     62.62 kB
+dist/assets/index-DEGurTfJ.css          386.21 kB │ gzip:  52.44 kB
+dist/assets/index-DkutVFTV.js         1,085.09 kB │ gzip: 350.16 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 228ms
+已写入服务器地址：http://127.0.0.1:8080
+  • electron-builder  version=26.18.0 os=27.2.0
+  • loaded configuration  file=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop/electron-builder.yml
+  • author is missed in the package.json  appPackageFile=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop/package.json
+  • packageManager not detected by file, falling back to environment detection  resolvedPackageManager=pnpm detected=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • detected workspace root for project using packageManager field  pm=pnpm config=pnpm@10.29.3 resolved=/Users/Mystic/Spirit/worktrees/m5-pack projectDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • executing @electron/rebuild  electronVersion=45.3.0 arch=arm64 buildFromSource=false workspaceRoot=/Users/Mystic/Spirit/worktrees/m5-pack projectDir=./ appDir=./
+  • installing native dependencies  arch=arm64
+  • completed installing native dependencies
+  • packaging       platform=darwin arch=arm64 electron=45.3.0 appOutDir=release/mac-arm64
+  • downloaded      label=electron progress=100%
+  • downloaded electron zip extracted successfully  output=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop/release/mac-arm64
+  • searching for node modules  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • no node modules found in collection, trying next search directory  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • searching for node modules  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • no node modules found in collection, trying next search directory  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • searching for node modules  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • using manual traversal of node_modules to build dependency tree
+  • no node modules found in collection, trying next search directory  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • searching for node modules  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • using manual traversal of node_modules to build dependency tree
+  • no node modules found in collection, trying next search directory  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • no node modules returned while searching directories  searchDirectories=["","/Users/Mystic/Spirit/worktrees/m5-pack"]
+  • skipped macOS application code signing  reason=cannot find valid "Developer ID Application" identity or custom non-Apple code signing certificate, it could cause some undefined behaviour, e.g. macOS localized description not visible, see https://electron.build/code-signing allIdentities=     0 identities found
+                                                Valid identities only
+     0 valid identities found
+  • building        target=DMG arch=arm64 file=release/Spirit-0.0.0-arm64.dmg
+  • executing @electron/rebuild  electronVersion=45.3.0 arch=x64 buildFromSource=false workspaceRoot=/Users/Mystic/Spirit/worktrees/m5-pack projectDir=./ appDir=./
+  • installing native dependencies  arch=x64
+  • completed installing native dependencies
+  • packaging       platform=darwin arch=x64 electron=45.3.0 appOutDir=release/mac
+  • downloaded      label=electron progress=100%
+  • building block map  blockMapFile=release/Spirit-0.0.0-arm64.dmg.blockmap
+  • downloaded electron zip extracted successfully  output=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop/release/mac
+  • searching for node modules  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • no node modules found in collection, trying next search directory  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • searching for node modules  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • no node modules found in collection, trying next search directory  pm=pnpm searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • searching for node modules  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • using manual traversal of node_modules to build dependency tree
+  • no node modules found in collection, trying next search directory  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack/spirit-desktop
+  • searching for node modules  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • using manual traversal of node_modules to build dependency tree
+  • no node modules found in collection, trying next search directory  pm=traversal searchDir=/Users/Mystic/Spirit/worktrees/m5-pack
+  • no node modules returned while searching directories  searchDirectories=["","/Users/Mystic/Spirit/worktrees/m5-pack"]
+  • skipped macOS application code signing  reason=cannot find valid "Developer ID Application" identity or custom non-Apple code signing certificate, it could cause some undefined behaviour, e.g. macOS localized description not visible, see https://electron.build/code-signing allIdentities=     0 identities found
+                                                Valid identities only
+     0 valid identities found
+  • building        target=DMG arch=x64 file=release/Spirit-0.0.0.dmg
+  • building block map  blockMapFile=release/Spirit-0.0.0.dmg.blockmap

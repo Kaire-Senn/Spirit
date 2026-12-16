@@ -1,0 +1,11 @@
+
+> spirit@ typecheck /Users/Mystic/Spirit/spirit
+> pnpm -r --if-present typecheck
+
+Scope: 4 of 5 workspace projects
+spirit-worker typecheck$ tsc --noEmit
+spirit-worker typecheck: Done
+spirit-web typecheck$ vue-tsc --noEmit
+spirit-desktop typecheck$ vue-tsc --noEmit
+spirit-desktop typecheck: Done
+spirit-web typecheck: Done

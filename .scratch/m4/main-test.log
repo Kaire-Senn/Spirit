@@ -1,0 +1,43 @@
+
+> spirit@ test /Users/Mystic/Spirit/spirit
+> pnpm -r --if-present test
+
+Scope: 4 of 5 workspace projects
+spirit-worker test$ vitest run
+spirit-worker test:  RUN  v5.1.2 /Users/Mystic/Spirit/spirit/spirit-worker
+spirit-worker test:  Test Files  3 passed (3)
+spirit-worker test:       Tests  19 passed (19)
+spirit-worker test:    Start at  10:51:28
+spirit-worker test:    Duration  945ms (import 60%, tests 39%, transform 1%)
+spirit-worker test: Done
+spirit-desktop test$ vitest run && node --test electron/*.test.js
+spirit-web test$ vitest run
+spirit-desktop test:  RUN  v5.1.2 /Users/Mystic/Spirit/spirit/spirit-desktop
+spirit-web test:  RUN  v5.1.2 /Users/Mystic/Spirit/spirit/spirit-web
+spirit-desktop test:  Test Files  5 passed (5)
+spirit-desktop test:       Tests  53 passed (53)
+spirit-desktop test:    Start at  10:51:29
+spirit-desktop test:    Duration  2.34s (transform 36%, import 25%, environment 24%, tests 14%)
+spirit-web test:  Test Files  10 passed (10)
+spirit-web test:       Tests  54 passed (54)
+spirit-web test:    Start at  10:51:29
+spirit-web test:    Duration  2.44s (transform 37%, import 25%, environment 24%, tests 14%)
+spirit-web test: Done
+spirit-desktop test: ▶ resolveAsset
+spirit-desktop test:   ✔ resolves normal asset paths inside renderer directory (0.271458ms)
+spirit-desktop test:   ✔ maps root path / to index.html (0.035333ms)
+spirit-desktop test:   ✔ rejects parent directory traversal paths (0.037333ms)
+spirit-desktop test:   ✔ rejects percent-encoded traversal paths such as %2e%2e (0.042208ms)
+spirit-desktop test: ✔ resolveAsset (0.73825ms)
+spirit-desktop test: ▶ extractRequestPath
+spirit-desktop test:   ✔ preserves raw dot segments on spirit://app URLs so traversal cannot hide (0.096666ms)
+spirit-desktop test: ✔ extractRequestPath (0.476166ms)
+spirit-desktop test: ℹ tests 5
+spirit-desktop test: ℹ suites 2
+spirit-desktop test: ℹ pass 5
+spirit-desktop test: ℹ fail 0
+spirit-desktop test: ℹ cancelled 0
+spirit-desktop test: ℹ skipped 0
+spirit-desktop test: ℹ todo 0
+spirit-desktop test: ℹ duration_ms 54.88225
+spirit-desktop test: Done

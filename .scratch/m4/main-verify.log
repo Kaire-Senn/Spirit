@@ -1,0 +1,162 @@
+10:53:52.264 [main] WARN org.springframework.context.annotation.AnnotationConfigApplicationContext -- Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'app.spirit.server.security.SecretCipher': Failed to instantiate [app.spirit.server.security.SecretCipher]: Constructor threw exception
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/Users/Mystic/Maven_Store/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+10:53:52.784 [main] INFO app.spirit.server.security.BootstrapAdmin -- 已创建初始管理员 bootstrap-admin
+10:53:52.804 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [app.spirit.server.auth.AuthSingleConnectionTests]: AuthSingleConnectionTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:53:52.846 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.auth.AuthSingleConnectionTests
+10:53:52.851 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [app.spirit.server.auth.AuthSingleConnectionTests]: AuthSingleConnectionTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:53:52.851 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+10:53:52.854 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.auth.AuthSingleConnectionTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.3)
+
+2026-12-16T10:53:53.031+08:00  INFO 99516 --- [spirit-server] [           main] a.s.s.auth.AuthSingleConnectionTests     : Starting AuthSingleConnectionTests using Java 21.0.12.1 with PID 99516 (started by Aevis in /Users/Mystic/Spirit/spirit/spirit-server)
+2026-12-16T10:53:53.031+08:00  INFO 99516 --- [spirit-server] [           main] a.s.s.auth.AuthSingleConnectionTests     : The following 1 profile is active: "test"
+2026-12-16T10:53:53.264+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-16T10:53:53.265+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-16T10:53:53.275+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 Redis repository interfaces.
+2026-12-16T10:53:53.479+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-16T10:53:54.029+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1372696b
+2026-12-16T10:53:54.031+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-16T10:53:54.092+08:00  INFO 99516 --- [spirit-server] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://117.72.33.122:3308/spirit_test?createDatabaseIfNotExist=true&characterEncoding=utf8&serverTimezone=UTC (MySQL 8.4)
+2026-12-16T10:53:54.884+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.285s)
+2026-12-16T10:53:55.434+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema `spirit_test`: 4
+2026-12-16T10:53:55.474+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Schema `spirit_test` is up to date. No migration necessary.
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.19 
+2026-12-16T10:53:55.992+08:00  WARN 99516 --- [spirit-server] [           main] i.n.r.d.DnsServerAddressStreamProviders  : Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+2026-12-16T10:53:56.382+08:00  INFO 99516 --- [spirit-server] [           main] b.m.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.web.context.support.GenericWebApplicationContext@1850f2da
+2026-12-16T10:53:56.435+08:00  INFO 99516 --- [spirit-server] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:53:56.435+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:53:56.436+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-16T10:53:56.449+08:00  INFO 99516 --- [spirit-server] [           main] a.s.s.auth.AuthSingleConnectionTests     : Started AuthSingleConnectionTests in 3.518 seconds (process running for 4.652)
+2026-12-16T10:53:57.985+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.auth.AuthEndpointTests]: AuthEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:53:57.986+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.auth.AuthEndpointTests
+2026-12-16T10:53:57.987+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.auth.AuthEndpointTests]: AuthEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:53:57.987+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:53:57.987+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.auth.AuthEndpointTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.3)
+
+2026-12-16T10:53:58.010+08:00  INFO 99516 --- [spirit-server] [           main] a.spirit.server.auth.AuthEndpointTests   : Starting AuthEndpointTests using Java 21.0.12.1 with PID 99516 (started by Aevis in /Users/Mystic/Spirit/spirit/spirit-server)
+2026-12-16T10:53:58.010+08:00  INFO 99516 --- [spirit-server] [           main] a.spirit.server.auth.AuthEndpointTests   : The following 1 profile is active: "test"
+2026-12-16T10:53:58.074+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-16T10:53:58.074+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-16T10:53:58.077+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 Redis repository interfaces.
+2026-12-16T10:53:58.105+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-16T10:53:58.507+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@69765d94
+2026-12-16T10:53:58.508+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-16T10:53:58.544+08:00  INFO 99516 --- [spirit-server] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://117.72.33.122:3308/spirit_test?createDatabaseIfNotExist=true&characterEncoding=utf8&serverTimezone=UTC (MySQL 8.4)
+2026-12-16T10:53:59.229+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.247s)
+2026-12-16T10:53:59.732+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema `spirit_test`: 4
+2026-12-16T10:53:59.771+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Schema `spirit_test` is up to date. No migration necessary.
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.19 
+2026-12-16T10:54:00.161+08:00  INFO 99516 --- [spirit-server] [           main] b.m.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.web.context.support.GenericWebApplicationContext@7ca29492
+2026-12-16T10:54:00.172+08:00  INFO 99516 --- [spirit-server] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:54:00.172+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:54:00.172+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-16T10:54:00.176+08:00  INFO 99516 --- [spirit-server] [           main] a.spirit.server.auth.AuthEndpointTests   : Started AuthEndpointTests in 2.178 seconds (process running for 8.379)
+2026-12-16T10:54:23.807+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.auth.AuthRefreshRaceTests]: AuthRefreshRaceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:23.809+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.auth.AuthRefreshRaceTests
+2026-12-16T10:54:23.810+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.auth.AuthRefreshRaceTests]: AuthRefreshRaceTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:23.810+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:23.811+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.auth.AuthRefreshRaceTests
+2026-12-16T10:54:25.067+08:00  INFO 99516 --- [spirit-server] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:54:25.067+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:54:25.067+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-16T10:54:27.619+08:00  INFO 99516 --- [spirit-server] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:54:27.620+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:54:27.620+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-16T10:54:28.781+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.health.HealthEndpointTests]: HealthEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:28.788+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.health.HealthEndpointTests
+2026-12-16T10:54:28.788+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.health.HealthEndpointTests]: HealthEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:28.789+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.health.HealthEndpointTests
+2026-12-16T10:54:29.009+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.admin.AdminConsoleEndpointTests]: AdminConsoleEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:29.019+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.admin.AdminConsoleEndpointTests
+2026-12-16T10:54:29.020+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.admin.AdminConsoleEndpointTests]: AdminConsoleEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:29.020+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:54:29.021+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.admin.AdminConsoleEndpointTests
+2026-12-16T10:55:57.144+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.admin.AdminUserEndpointTests]: AdminUserEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:55:57.146+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.admin.AdminUserEndpointTests
+2026-12-16T10:55:57.147+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.admin.AdminUserEndpointTests]: AdminUserEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:55:57.147+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:55:57.149+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.admin.AdminUserEndpointTests
+2026-12-16T10:56:47.854+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.admin.AdminMonitoringEndpointTests]: AdminMonitoringEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:56:47.858+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.admin.AdminMonitoringEndpointTests
+2026-12-16T10:56:47.860+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.admin.AdminMonitoringEndpointTests]: AdminMonitoringEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:56:47.860+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:56:47.861+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.admin.AdminMonitoringEndpointTests
+2026-12-16T10:56:48.088+08:00  INFO 99516 --- [spirit-server] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:56:48.088+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:56:48.088+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-16T10:56:48.091+08:00 ERROR 99516 --- [spirit-server] [           main] a.s.s.common.GlobalExceptionHandler      : Unhandled request error (IllegalStateException)
+2026-12-16T10:56:48.206+08:00  WARN 99516 --- [spirit-server] [           main] a.s.server.errorlog.ErrorLogService      : Could not write request error log (DataAccessResourceFailureException)
+2026-12-16T10:56:58.500+08:00  INFO 99516 --- [spirit-server] [           main] o.s.mock.web.MockServletContext          : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:56:58.500+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:56:58.500+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-16T10:56:58.501+08:00 ERROR 99516 --- [spirit-server] [           main] a.s.s.common.GlobalExceptionHandler      : Unhandled request error (IllegalStateException)
+2026-12-16T10:56:58.699+08:00 ERROR 99516 --- [spirit-server] [           main] a.s.s.common.GlobalExceptionHandler      : Unhandled request error (IllegalStateException)
+2026-12-16T10:57:03.413+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.review.ReviewEndpointTests]: ReviewEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:57:03.428+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.review.ReviewEndpointTests
+2026-12-16T10:57:03.429+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.review.ReviewEndpointTests]: ReviewEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:57:03.429+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:57:03.430+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.review.ReviewEndpointTests
+2026-12-16T10:59:49.112+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.review.ExpertPackageEndpointTests]: ExpertPackageEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:59:49.114+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.review.ExpertPackageEndpointTests
+2026-12-16T10:59:49.114+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.review.ExpertPackageEndpointTests]: ExpertPackageEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:59:49.114+08:00  INFO 99516 --- [spirit-server] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [app.spirit.server.ApiEndpointTests]: ApiEndpointTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T10:59:49.114+08:00  INFO 99516 --- [spirit-server] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration app.spirit.server.SpiritServerApplication for test class app.spirit.server.review.ExpertPackageEndpointTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.3)
+
+2026-12-16T10:59:49.127+08:00  INFO 99516 --- [spirit-server] [           main] a.s.s.review.ExpertPackageEndpointTests  : Starting ExpertPackageEndpointTests using Java 21.0.12.1 with PID 99516 (started by Aevis in /Users/Mystic/Spirit/spirit/spirit-server)
+2026-12-16T10:59:49.127+08:00  INFO 99516 --- [spirit-server] [           main] a.s.s.review.ExpertPackageEndpointTests  : The following 1 profile is active: "test"
+2026-12-16T10:59:49.196+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-16T10:59:49.196+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-16T10:59:49.199+08:00  INFO 99516 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 Redis repository interfaces.
+2026-12-16T10:59:49.297+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-16T10:59:49.679+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@72373e0b
+2026-12-16T10:59:49.679+08:00  INFO 99516 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-16T10:59:49.712+08:00  INFO 99516 --- [spirit-server] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://117.72.33.122:3308/spirit_test?createDatabaseIfNotExist=true&characterEncoding=utf8&serverTimezone=UTC (MySQL 8.4)
+2026-12-16T10:59:50.368+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 4 migrations (execution time 00:00.247s)
+2026-12-16T10:59:50.836+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema `spirit_test`: 4
+2026-12-16T10:59:50.874+08:00  INFO 99516 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Schema `spirit_test` is up to date. No migration necessary.
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.19 
+2026-12-16T10:59:51.236+08:00  INFO 99516 --- [spirit-server] [           main] b.m.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.web.context.support.GenericWebApplicationContext@4241aecb
+2026-12-16T10:59:51.246+08:00  INFO 99516 --- [spirit-server] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-16T10:59:51.246+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T10:59:51.246+08:00  INFO 99516 --- [spirit-server] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-12-16T10:59:51.250+08:00  INFO 99516 --- [spirit-server] [           main] a.s.s.review.ExpertPackageEndpointTests  : Started ExpertPackageEndpointTests in 2.133 seconds (process running for 359.454)

@@ -1,0 +1,39 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.3)
+
+2026-12-15T23:52:42.101+08:00  INFO 30343 --- [spirit-server] [           main] a.spirit.server.SpiritServerApplication  : Starting SpiritServerApplication v0.0.1-SNAPSHOT using Java 21.0.12.1 with PID 30343 (/Users/Mystic/Spirit/worktrees/m1-review-fixes/spirit-server/target/spirit-server-0.0.1-SNAPSHOT.jar started by Aevis in /Users/Mystic/Spirit/worktrees/m1-review-fixes/spirit-server)
+2026-12-15T23:52:42.103+08:00  INFO 30343 --- [spirit-server] [           main] a.spirit.server.SpiritServerApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-12-15T23:52:42.480+08:00  INFO 30343 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-15T23:52:42.481+08:00  INFO 30343 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-15T23:52:42.491+08:00  INFO 30343 --- [spirit-server] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 0 Redis repository interfaces.
+2026-12-15T23:52:42.783+08:00  INFO 30343 --- [spirit-server] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-15T23:52:42.791+08:00  INFO 30343 --- [spirit-server] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-15T23:52:42.791+08:00  INFO 30343 --- [spirit-server] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-15T23:52:42.802+08:00  INFO 30343 --- [spirit-server] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 654 ms
+2026-12-15T23:52:42.918+08:00  INFO 30343 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-15T23:52:43.735+08:00  INFO 30343 --- [spirit-server] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@63326a3a
+2026-12-15T23:52:43.737+08:00  INFO 30343 --- [spirit-server] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-15T23:52:43.814+08:00  INFO 30343 --- [spirit-server] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://117.72.33.122:3308/spirit?createDatabaseIfNotExist=true&characterEncoding=utf8&serverTimezone=UTC (MySQL 8.4)
+2026-12-15T23:52:46.102+08:00  INFO 30343 --- [spirit-server] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 3 migrations (execution time 00:01.301s)
+2026-12-15T23:52:47.000+08:00  INFO 30343 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema `spirit`: 2
+2026-12-15T23:52:47.301+08:00  INFO 30343 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema `spirit` to version "3 - expert groups"
+2026-12-15T23:52:49.359+08:00  INFO 30343 --- [spirit-server] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema `spirit`, now at version v3 (execution time 00:00.644s)
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.19 
+2026-12-15T23:52:50.149+08:00  WARN 30343 --- [spirit-server] [           main] i.n.r.d.DnsServerAddressStreamProviders  : Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+2026-12-15T23:52:50.639+08:00  INFO 30343 --- [spirit-server] [           main] b.m.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@62ea3440
+2026-12-15T23:52:50.711+08:00  INFO 30343 --- [spirit-server] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-15T23:52:50.719+08:00  INFO 30343 --- [spirit-server] [           main] a.spirit.server.SpiritServerApplication  : Started SpiritServerApplication in 8.845 seconds (process running for 9.091)
+2026-12-15T23:52:52.525+08:00  INFO 30343 --- [spirit-server] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-15T23:52:52.525+08:00  INFO 30343 --- [spirit-server] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-15T23:52:52.526+08:00  INFO 30343 --- [spirit-server] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-15T23:57:47.465+08:00  INFO 30343 --- [spirit-server] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete

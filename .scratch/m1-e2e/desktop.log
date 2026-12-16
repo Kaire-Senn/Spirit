@@ -1,0 +1,24 @@
+
+> @spirit/desktop@0.0.0 start /Users/Mystic/Spirit/spirit/spirit-desktop
+> vite build && electron .
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 1622 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           0.47 kB │ gzip:   0.32 kB
+dist/assets/spirit-logo-BaguIAhf.png     62.62 kB
+dist/assets/index-BGCiQdlS.css          372.63 kB │ gzip:  50.36 kB
+dist/assets/index-lPYI7Hp9.js         1,034.34 kB │ gzip: 335.02 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 215ms
+2026-12-15 15:43:49.273 Electron[89651:23303928] TSM AdjustCapsLockLEDForKeyTransitionHandling - _ISSetPhysicalKeyboardCapsLockLED Inhibit
+2026-12-15 15:43:49.277 Electron[89651:23303928] error messaging the mach port for IMKCFRunLoopWakeUpReliable
+/Users/Mystic/Spirit/spirit/node_modules/.pnpm/electron@45.3.0/node_modules/electron/dist/Electron.app/Contents/MacOS/Electron exited with signal SIGTERM
+ ELIFECYCLE  Command failed.

@@ -1,0 +1,43 @@
+
+> spirit@ test /Users/Mystic/Spirit/spirit
+> pnpm -r --if-present test
+
+Scope: 4 of 5 workspace projects
+spirit-worker test$ vitest run
+spirit-worker test:  RUN  v5.1.2 /Users/Mystic/Spirit/spirit/spirit-worker
+spirit-worker test:  Test Files  3 passed (3)
+spirit-worker test:       Tests  19 passed (19)
+spirit-worker test:    Start at  00:05:05
+spirit-worker test:    Duration  1.04s (import 58%, tests 38%, transform 4%)
+spirit-worker test: Done
+spirit-desktop test$ vitest run && node --test electron/*.test.js
+spirit-web test$ vitest run
+spirit-web test:  RUN  v5.1.2 /Users/Mystic/Spirit/spirit/spirit-web
+spirit-desktop test:  RUN  v5.1.2 /Users/Mystic/Spirit/spirit/spirit-desktop
+spirit-desktop test:  Test Files  4 passed (4)
+spirit-desktop test:       Tests  23 passed (23)
+spirit-desktop test:    Start at  00:05:06
+spirit-desktop test:    Duration  2.12s (transform 40%, import 25%, environment 25%, tests 10%)
+spirit-desktop test: ▶ resolveAsset
+spirit-desktop test:   ✔ resolves normal asset paths inside renderer directory (0.296708ms)
+spirit-desktop test:   ✔ maps root path / to index.html (0.040167ms)
+spirit-desktop test:   ✔ rejects parent directory traversal paths (0.040333ms)
+spirit-desktop test:   ✔ rejects percent-encoded traversal paths such as %2e%2e (0.038958ms)
+spirit-desktop test: ✔ resolveAsset (0.785875ms)
+spirit-desktop test: ▶ extractRequestPath
+spirit-desktop test:   ✔ preserves raw dot segments on spirit://app URLs so traversal cannot hide (0.10975ms)
+spirit-desktop test: ✔ extractRequestPath (0.529875ms)
+spirit-web test:  Test Files  8 passed (8)
+spirit-web test:       Tests  43 passed (43)
+spirit-web test:    Start at  00:05:06
+spirit-desktop test: ℹ tests 5
+spirit-desktop test: ℹ suites 2
+spirit-desktop test: ℹ pass 5
+spirit-desktop test: ℹ fail 0
+spirit-desktop test: ℹ cancelled 0
+spirit-desktop test: ℹ skipped 0
+spirit-desktop test: ℹ todo 0
+spirit-desktop test: ℹ duration_ms 59.575542
+spirit-web test:    Duration  2.24s (transform 35%, environment 28%, import 26%, tests 11%)
+spirit-desktop test: Done
+spirit-web test: Done
